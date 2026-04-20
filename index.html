@@ -1,14 +1,35 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎰 연금복권 720+ 번호 추천</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for modern UI -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="bg-noise"></div>
+    <div class="app-container">
+        <header>
+            <h1>🎰 연금복권 <span class="highlight">720+</span></h1>
+            <p class="subtitle">행운의 번호를 지금 바로 확인하세요!</p>
+        </header>
+
+        <main>
+            <!-- 메인 애플리케이션 컴포넌트 -->
+            <lotto-app></lotto-app>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Lotto Luck. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="main.js" type="module"></script>
+    <script>
+        // Lucide 아이콘 초기화
+        lucide.createIcons();
+    </script>
 </body>
 </html>
